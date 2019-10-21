@@ -13,4 +13,4 @@ Diante do problema, desenvolvemos uma ferramenta que possibilite diretores, prof
 
 
 # A fase de testes
-Você pode consultar o Plano de Testes aqui e executá-los. Ao final dos testes pode responder a um questionário, que pode ser acessado aqui, que foi elaborado para obter-se relatos da experiência em nossa ferramenta.
+Você pode consultar o [Plano de Testes aqui](https://github.com/ddvargas/MinhaEscolaNoPNE/wiki/Plano-de-Testes) e executá-los. Ao final dos testes pode responder a um questionário, que pode ser acessado aqui, que foi elaborado para obter-se relatos da experiência em nossa ferramenta.
