@@ -1,5 +1,5 @@
 # Plano de Testes
-Este é um plano de testes para a ferramenta **Minha Escola no PNE**. Ele está estruturado em pequenas tarefas, que podem ser realizadas na ordem que você preferir. Incentivamos também o usuário explorar livremente a ferramenta. Após a exploração e execução das tarefas de teste, pedimos que preencha o formulário, que está no final desta página, para termos retorno e aprimorar a ferrramenta.
+Este é um plano de testes para a ferramenta **Minha Escola no PNE**. Ele está estruturado em pequenas tarefas, que podem ser realizadas na ordem que você preferir. Incentivamos também o usuário explorar livremente a ferramenta. Após a exploração e execução das tarefas de teste, pedimos que preencha o formulário, que está no final desta página, para termos retorno e aprimorar a ferramenta.
 
 Você pode acessar a ferramenta aqui: [projetominhaescolanopne.danielvargas-dv.com.br/](http://projetominhaescolanopne.danielvargas-dv.com.br/)
 
@@ -82,4 +82,4 @@ Essa tarefa testa erro de conexão da página de resultados.
 
 
 # Fim dos testes
-Pronto! Agora que terminou os testes, você pode acessar o formulário aqui ara dar o _feedback_
+Pronto! Agora que terminou os testes, você pode acessar o formulário aqui para dar o _feedback_
