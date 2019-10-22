@@ -1,5 +1,5 @@
 # Plano de Testes
-Este é um plano de testes para a ferramenta **Minha Escola no PNE**. Ele está estruturado em pequenas tarefas, que podem ser realizadas na ordem que você preferir, depois de realizar as tarefas preencha o formulário que está no final desta página para poder nos dar um retorno e passar o resultado dos testes.
+Este é um plano de testes para a ferramenta **Minha Escola no PNE**. Ele está estruturado em pequenas tarefas, que podem ser realizadas na ordem que você preferir. Incentivamos também o usuário explorar livremente a ferramenta. Após a exploração e execução das tarefas de teste, pedimos que preencha o formulário, que está no final desta página, para termos retorno e aprimorar a ferrramenta.
 
 Você pode acessar a ferramenta aqui: [projetominhaescolanopne.danielvargas-dv.com.br/](http://projetominhaescolanopne.danielvargas-dv.com.br/)
 
