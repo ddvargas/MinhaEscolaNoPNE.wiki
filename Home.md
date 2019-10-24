@@ -6,7 +6,7 @@ Tivemos como missão o tratamento de microdados da educação, disponibilizado p
 
 
 ## O Problema
-O Plano Nacional de Educação (PNE) é uma lei que trata da melhoria da educação no Brasil. Ela foi estruturada em forma de 20 metas a serem cumpridas até 2024. A partir daí, foram elaboradas métricas e coleta de dados para o monitoramento delas. Outra ferramenta elaborada foi o [Observatório do PNE](https://www.observatoriodopne.org.br/) que trabalha os microdados e mostra a um nível nacional o cumprimento das metas. Porém não existe nenhuma ferramenta que possa mostrar para uma instituição de ensino o quanto ela contribui ou pode contribuir para o PNE.
+O Plano Nacional de Educação (PNE) é uma lei que trata da melhoria da educação no Brasil. Ela foi estruturada em forma de 20 metas a serem cumpridas até 2024. A partir daí, foram elaboradas métricas e coleta de dados para o monitoramento. Outra ferramenta elaborada foi o [Observatório do PNE](https://www.observatoriodopne.org.br/) que trabalha os microdados e mostra a um nível nacional o cumprimento das metas. Porém não existe nenhuma ferramenta que possa mostrar para uma instituição de ensino o quanto ela contribui ou pode contribuir para o PNE.
 
 ## A Solução
 Diante do problema, desenvolvemos uma ferramenta que possibilite diretores, professores, alunos e comunidade em geral a visualizar o quanto uma instituição de ensino contribui para o cumprimento das metas do PNE de acordo com suas características e o meio em que está inserida. A ferramenta possibilita a identificação de fraquezas, oportunidades e pontos positivos.
